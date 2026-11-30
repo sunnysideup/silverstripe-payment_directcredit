@@ -1,46 +1,37 @@
 {
-    "name": "sunnysideup/payment_directcredit",
-    "type": "silverstripe-vendormodule",
-    "description": "add the direct credit (bank to bank) payment option to your silverstripe e-commerce and silverstripe payment modules.",
-    "keywords": [
-        "Silverstripe-CMS",
-        "CMS",
-        "Silverstripe",
-        "ecommerce",
-        "e-commerce",
-        "shop",
-        "direct credit",
-        "cart",
-        "bank account pay"
-    ],
-    "license": "BSD-3-Clause",
-    "authors": [
-        {
-            "name": "Nicolaas Francken",
-            "email": "modules@sunnysideup.co.nz",
-            "role": "lead developer"
-        }
-    ],
-    "require": {
-        "silverstripe/recipe-cms": "^6.0"
-    },
-    "extra": [],
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\PaymentDirectcredit\\": "src/"
-        }
-    },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/oscarholt/silverstripe-ecommerce.git"
-        }
-    ],
-    "yet-to-update": {
-        "sunnysideup/ecommerce": {
-            "section": "require",
-            "current": "^5.0-dev",
-            "reason": "no-compatible-stable-release"
-        }
+  "name": "sunnysideup/payment_directcredit",
+  "type": "silverstripe-vendormodule",
+  "description": "add the direct credit (bank to bank) payment option to your silverstripe e-commerce and silverstripe payment modules.",
+  "keywords": [
+    "Silverstripe-CMS",
+    "CMS",
+    "Silverstripe",
+    "ecommerce",
+    "e-commerce",
+    "shop",
+    "direct credit",
+    "cart",
+    "bank account pay"
+  ],
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Nicolaas Francken",
+      "email": "modules@sunnysideup.co.nz",
+      "role": "lead developer"
     }
+  ],
+  "require": {
+    "silverstripe/recipe-cms": "^6.0",
+    "silverstripe/framework": "^6.3.10"
+  },
+  "extra": {},
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\PaymentDirectcredit\\": "src/"
+    }
+  },
+  "suggest": {
+    "sunnysideup/ecommerce": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/ecommerce:dev-main"
+  }
 }
