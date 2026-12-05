@@ -8,13 +8,16 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/payment_directcredit/d/monthly)](https://packagist.org/packages/sunnysideup/payment_directcredit)
 
 
-## Documentation
+## TL;DR
 
+Add the module and then add:
 
+```yml
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/payment_directcredit/classes.xhtml)
+Sunnysideup\Ecommerce\Model\Money\EcommercePayment:
+  supported_methods:
+    Sunnysideup\PaymentDirectcredit\DirectCreditPayment: "Direct Credit (payment into bank account)"
+```
 
 
 ## Requirements
